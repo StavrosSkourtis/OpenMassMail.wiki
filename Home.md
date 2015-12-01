@@ -1,4 +1,4 @@
-![](http://s11.postimg.org/ogfo1ua37/omsicon.png)
+![](http://s28.postimg.org/cp4c8l6d9/omsicon.png)
 
 # ## **What is Open Mass Sender?**
 

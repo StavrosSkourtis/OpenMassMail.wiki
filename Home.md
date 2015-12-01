@@ -1,6 +1,6 @@
 ![](http://s28.postimg.org/cp4c8l6d9/omsicon.png)
 
-# ## **What is Open Mass Sender?**
+# What is Open Mass Sender?
 
 Open Mass Sender, OMS for short, is an open source bulk email and SMS sender started as a group university project.It aims to be a well designed base that can evolve in a free software solution for sending mail either via sms or email and manage subscriptions.
 
